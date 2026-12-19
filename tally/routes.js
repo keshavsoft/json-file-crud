@@ -1,10 +1,8 @@
 import { Hono } from "hono";
 import masters from "./masters/routes.js";
 
-export default function apiRoutes() {
-  const honoRoutes = new Hono();
+const hono = new Hono();
 
-  honoRoutes.route("/masters", masters());
+hono.route("/masters", masters);
 
-  return honoRoutes;
-}
+export default hono;

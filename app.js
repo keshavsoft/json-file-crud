@@ -10,7 +10,7 @@ dataStore.configure({ dataRoot: new URL("./data/", import.meta.url) });
 const honoApp = new Hono();
 
 honoApp.route("/api", apiRoutes(dataStore));
-honoApp.route("/tally", tallyRoutes());
+honoApp.route("/tally", tallyRoutes);
 
 honoApp.use("/*", serveStatic({ root: "./public" }));
 honoApp.get("/", (c) => c.redirect("/index.html"));

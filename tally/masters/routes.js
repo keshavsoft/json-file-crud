@@ -1,14 +1,12 @@
 import { Hono } from "hono";
 import { Ledger } from "tally-masters";
 
-export default function receiptsRoutes() {
-  const honoRoutes = new Hono();
+const hono = new Hono();
 
-  honoRoutes.get("/ledgers", async (c) => {
-    const result = await Ledger();
+hono.get("/ledgers", async (c) => {
+  const result = await Ledger();
 
-    return c.json(result);
-  });
+  return c.json(result);
+});
 
-  return honoRoutes;
-};
+export default hono;
