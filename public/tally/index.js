@@ -7,8 +7,10 @@ const start = async () => {
     window.ks.jsonRenderers.build.simple.render({
         mainKey: "table",
         subKey: "simple",
-        data,
-        columns,
+        raka: {
+            data,
+            columns
+        },
         targetHtmlId: "table-container-1",
         appendPosition: "replace",
         showLog: false
