@@ -146,7 +146,7 @@ async function runOperation(operation = operationSelect.value) {
   try { body = JSON.parse(payloadInput.value || "{}"); }
   catch (error) { showResult({ error: `Invalid JSON: ${error.message}` }, false); return; }
   try {
-    const response = await fetch(`/api/receipts/${operation}`, { method: item.method, headers: { "Content-Type": "application/json" }, ...(item.method === "GET" ? {} : { body: JSON.stringify(body) }) });
+    const response = await fetch(`/api/receipts/${operation}`, { method: item.method, headers: { "Content-Type": "application/json" }, ...(item.method === "get" ? {} : { body: JSON.stringify(body) }) });
     const data = await response.json();
     showResult(data, response.ok && data.ok !== false);
     await refreshRecords();
