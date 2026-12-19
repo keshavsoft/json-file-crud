@@ -1,9 +1,9 @@
 import columns from "./columns.json" with { type: "json" };
 
 const navItems = [
-    { label: "Ledgers", class: "bi bi-table fs-4 d-block mx-auto mb-1" },
-    { label: "Stock Items", class: "bi bi-box-seam fs-4 d-block mx-auto mb-1" },
-    { label: "Units", class: "bi bi-rulers fs-4 d-block mx-auto mb-1" }
+    { id: "nav-ledgers", label: "Ledgers", class: "bi bi-table fs-4 d-block mx-auto mb-1" },
+    { id: "nav-stock-items", label: "Stock Items", class: "bi bi-box-seam fs-4 d-block mx-auto mb-1" },
+    { id: "nav-units", label: "Units", class: "bi bi-rulers fs-4 d-block mx-auto mb-1" }
 ];
 
 const start = async () => {
