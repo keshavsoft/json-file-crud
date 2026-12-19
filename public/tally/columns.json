@@ -1,0 +1,20 @@
+[
+  {
+    "columnName": "tallyName",
+    "label": "tallyName",
+    "type": "text",
+    "width": "260px"
+  },
+  {
+    "columnName": "tallyType",
+    "label": "tallyType",
+    "type": "text",
+    "width": "180px"
+  },
+  {
+    "columnName": "parent",
+    "label": "parent",
+    "type": "text",
+    "width": "120px"
+  }
+]
